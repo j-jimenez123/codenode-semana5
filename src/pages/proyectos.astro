@@ -1,0 +1,83 @@
+---
+const proyectos = [
+  {
+    nombre: "Portfolio personal",
+    descripcion: "Página personal para mostrar información sobre mí."
+  },
+  {
+    nombre: "Tienda online",
+    descripcion: "Web ficticia de productos online."
+  },
+  {
+    nombre: "Restaurante web",
+    descripcion: "Página para reservas y menú."
+  }
+];
+---
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<title>Proyectos</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#0f172a;
+color:white;
+padding:40px;
+}
+
+h1{
+text-align:center;
+margin-bottom:40px;
+}
+
+.contenedor{
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+a{
+display:inline-block;
+margin-top:20px;
+padding:12px 20px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+a:hover{
+background:white;
+}
+</style>
+</head>
+
+<body>
+<div class="contenedor">
+  <h1>Mis proyectos</h1>
+
+  {
+    proyectos.map((proyecto) => (
+      <div class="card">
+        <h2>{proyecto.nombre}</h2>
+        <p>{proyecto.descripcion}</p>
+      </div>
+    ))
+  }
+
+  <a href="/">Volver al inicio</a>
+</div>
+</body>
+</html>

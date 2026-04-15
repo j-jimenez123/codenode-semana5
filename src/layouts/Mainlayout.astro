@@ -1,0 +1,56 @@
+---
+const { title = "Portfolio" } = Astro.props;
+---
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>{title}</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#0f172a;
+      color:white;
+      padding:40px;
+      margin:0;
+    }
+
+    .contenedor{
+      max-width:900px;
+      margin:auto;
+    }
+
+    h1,h2,h3{
+      color:#38bdf8;
+    }
+
+    a{
+      color:#38bdf8;
+    }
+
+    .boton{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 20px;
+      background:#38bdf8;
+      color:black;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+    }
+
+    .boton:hover{
+      background:white;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="contenedor">
+    <slot />
+    <a class="boton" href="/">Volver al inicio</a>
+  </div>
+</body>
+</html>
